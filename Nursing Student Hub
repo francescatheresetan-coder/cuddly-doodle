@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Nursing Hub: Clinical Skills Library</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom font import for a professional look */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fc; /* Light background for easy reading */
+        }
+        .text-nursing-primary {
+            color: #008080; /* Teal/Turquoise accent color */
+        }
+        .bg-nursing-primary {
+            background-color: #008080;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white shadow-md sticky top-0 z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <div class="text-2xl font-extrabold text-nursing-primary">
+                The Nursing Hub
+            </div>
+            <!-- Simple Desktop Nav -->
+            <nav class="hidden md:flex space-x-6 text-gray-600 font-medium">
+                <a href="#" class="hover:text-nursing-primary transition duration-150">Skills Library</a>
+                <a href="#" class="hover:text-nursing-primary transition duration-150">Study Guides</a>
+                <a href="#" class="hover:text-nursing-primary transition duration-150">Community Forum</a>
+                <a href="#" class="px-3 py-1 bg-nursing-primary text-white rounded-lg hover:bg-teal-700 transition duration-150">Login</a>
+            </nav>
+            <!-- Mobile Menu Button (Placeholder for functionality) -->
+            <button class="md:hidden text-gray-600 focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="flex-grow max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+        <div class="text-center mb-10">
+            <h1 class="text-4xl sm:text-5xl font-extrabold text-gray-900 leading-tight mb-2">
+                Clinical Skills Library
+            </h1>
+            <p class="text-xl text-gray-500">
+                Bridging the gap between classroom and clinical practice, one video at a time.
+            </p>
+        </div>
+
+        <!-- Search Bar and Filters -->
+        <div class="mb-8 p-4 bg-white rounded-xl shadow-lg flex flex-col md:flex-row items-center space-y-4 md:space-y-0 md:space-x-4">
+            <input type="text" placeholder="Search procedures, terms, or exams (e.g., 'IM injection')"
+                   class="w-full md:flex-grow p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-nursing-primary focus:border-nursing-primary transition duration-150">
+            <select class="w-full md:w-auto p-3 border border-gray-300 rounded-lg bg-white appearance-none focus:ring-2 focus:ring-nursing-primary focus:border-nursing-primary transition duration-150">
+                <option>Filter by Category</option>
+                <option>Fundamentals</option>
+                <option>Medication Administration</option>
+                <option>Infection Control</option>
+                <option>Pediatrics</option>
+            </select>
+        </div>
+
+        <!-- Skills Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <!-- Skill Card 1: Sterile Gloving -->
+            <div class="bg-white rounded-xl shadow-xl hover:shadow-2xl transition duration-300 overflow-hidden">
+                <!-- Placeholder for Video Thumbnail/iFrame -->
+                <div class="aspect-video bg-gray-200 flex items-center justify-center text-gray-500 font-bold text-lg">
+                    Video Placeholder: Sterile Gloving
+                </div>
+                <div class="p-6">
+                    <h2 class="text-2xl font-bold mb-3 text-nursing-primary">Sterile Gloving Technique</h2>
+                    <p class="text-gray-600 mb-4 text-sm">
+                        A quick 3-minute video guide on the critical steps of maintaining sterility while donning gloves. Essential for any invasive procedure.
+                    </p>
+                    <div class="space-y-2 mb-4">
+                        <span class="inline-block bg-teal-100 text-teal-800 text-xs font-semibold px-2.5 py-0.5 rounded-full">Fundamentals</span>
+                        <span class="inline-block bg-teal-100 text-teal-800 text-xs font-semibold px-2.5 py-0.5 rounded-full">Infection Control</span>
+                    </div>
+
+                    <!-- Clinical Pearls -->
+                    <div class="p-3 bg-red-50 border-l-4 border-red-500 rounded-md">
+                        <p class="text-sm font-semibold text-red-700">Clinical Pearl:</p>
+                        <p class="text-xs text-red-600">The 1-inch border on the drape is considered non-sterile. Watch your corners!</p>
+                    </div>
+
+                    <a href="#" class="mt-4 block text-center py-2 bg-nursing-primary text-white font-medium rounded-lg hover:bg-teal-700 transition duration-150">
+                        View Full Checklist & Video
+                    </a>
+                </div>
+            </div>
+
+            <!-- Skill Card 2: Subcutaneous Injection -->
+            <div class="bg-white rounded-xl shadow-xl hover:shadow-2xl transition duration-300 overflow-hidden">
+                <!-- Placeholder for Video Thumbnail/iFrame -->
+                <div class="aspect-video bg-gray-200 flex items-center justify-center text-gray-500 font-bold text-lg">
+                    Video Placeholder: SubQ Injection
+                </div>
+                <div class="p-6">
+                    <h2 class="text-2xl font-bold mb-3 text-nursing-primary">Subcutaneous Injection (Heparin)</h2>
+                    <p class="text-gray-600 mb-4 text-sm">
+                        Detailed review of proper site selection, needle angle, and administration technique for common SubQ meds like Heparin and Insulin.
+                    </p>
+                    <div class="space-y-2 mb-4">
+                        <span class="inline-block bg-teal-100 text-teal-800 text-xs font-semibold px-2.5 py-0.5 rounded-full">Medication Admin</span>
+                        <span class="inline-block bg-teal-100 text-teal-800 text-xs font-semibold px-2.5 py-0.5 rounded-full">Skill Check</span>
+                    </div>
+
+                    <!-- Clinical Pearls -->
+                    <div class="p-3 bg-red-50 border-l-4 border-red-500 rounded-md">
+                        <p class="text-sm font-semibold text-red-700">Clinical Pearl:</p>
+                        <p class="text-xs text-red-600">Always pinch the skin for SubQ unless the patient is obese, and remember to rotate sites daily.</p>
+                    </div>
+
+                    <a href="#" class="mt-4 block text-center py-2 bg-nursing-primary text-white font-medium rounded-lg hover:bg-teal-700 transition duration-150">
+                        View Full Checklist & Video
+                    </a>
+                </div>
+            </div>
+
+            <!-- Skill Card 3: Head-to-Toe Assessment -->
+            <div class="bg-white rounded-xl shadow-xl hover:shadow-2xl transition duration-300 overflow-hidden">
+                <!-- Placeholder for Video Thumbnail/iFrame -->
+                <div class="aspect-video bg-gray-200 flex items-center justify-center text-gray-500 font-bold text-lg">
+                    Video Placeholder: H-to-T Assessment
+                </div>
+                <div class="p-6">
+                    <h2 class="text-2xl font-bold mb-3 text-nursing-primary">Systematic Head-to-Toe Assessment</h2>
+                    <p class="text-gray-600 mb-4 text-sm">
+                        A full 5-minute run-through of the complete systematic H-to-T assessment sequence, focusing on efficiency and thoroughness.
+                    </p>
+                    <div class="space-y-2 mb-4">
+                        <span class="inline-block bg-teal-100 text-teal-800 text-xs font-semibold px-2.5 py-0.5 rounded-full">Assessment</span>
+                        <span class="inline-block bg-teal-100 text-teal-800 text-xs font-semibold px-2.5 py-0.5 rounded-full">Med-Surg</span>
+                    </div>
+
+                    <!-- Clinical Pearls -->
+                    <div class="p-3 bg-red-50 border-l-4 border-red-500 rounded-md">
+                        <p class="text-sm font-semibold text-red-700">Clinical Pearl:</p>
+                        <p class="text-xs text-red-600">Don't forget to look under dressings and remove socks to check for swelling and skin breakdown.</p>
+                    </div>
+
+                    <a href="#" class="mt-4 block text-center py-2 bg-nursing-primary text-white font-medium rounded-lg hover:bg-teal-700 transition duration-150">
+                        View Full Checklist & Video
+                    </a>
+                </div>
+            </div>
+
+        </div> <!-- End Skills Grid -->
+
+        <!-- Call to Action Section -->
+        <div class="mt-16 p-8 bg-nursing-primary rounded-xl text-center shadow-2xl">
+            <h3 class="text-3xl font-bold text-white mb-3">Need a Study Buddy?</h3>
+            <p class="text-white mb-6 opacity-90">
+                Access hundreds of flashcards and practice quizzes instantly. Join The Nursing Hub community today!
+            </p>
+            <a href="#" class="inline-block px-8 py-3 bg-white text-nursing-primary font-bold rounded-full text-lg shadow-md hover:bg-gray-100 transition duration-150">
+                Get Started for Free
+            </a>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="mt-10 bg-gray-800 text-white p-8">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 text-sm">
+            <div>
+                <h4 class="font-bold text-lg mb-2 text-nursing-primary">The Nursing Hub</h4>
+                <p class="text-gray-400">Your dedicated resource for success in nursing school. Built by nurses, for future nurses.</p>
+            </div>
+            <div>
+                <h4 class="font-bold text-lg mb-2">Quick Links</h4>
+                <ul class="space-y-1">
+                    <li><a href="#" class="text-gray-400 hover:text-nursing-primary">About Us</a></li>
+                    <li><a href="#" class="text-gray-400 hover:text-nursing-primary">Privacy Policy</a></li>
+                    <li><a href="#" class="text-gray-400 hover:text-nursing-primary">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold text-lg mb-2">Resources</h4>
+                <ul class="space-y-1">
+                    <li><a href="#" class="text-gray-400 hover:text-nursing-primary">Pharmacology Review</a></li>
+                    <li><a href="#" class="text-gray-400 hover:text-nursing-primary">Dosage Calculation</a></li>
+                    <li><a href="#" class="text-gray-400 hover:text-nursing-primary">Career Advice</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="mt-8 pt-4 border-t border-gray-700 text-center text-gray-500 text-xs">
+            &copy; 2025 The Nursing Hub. All Rights Reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
